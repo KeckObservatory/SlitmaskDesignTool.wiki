@@ -42,6 +42,8 @@ The chosen output format should be readily translatable to:
 ## Required Functionalities
 * display a sky image (user or dss)
 * overlay the instrument focal plane layout with detectors and gaps
+* the rendering of the detector plane back to the slit mask plane must be transformed according to the actual distortion of the instrument
+* the rendering of the slit mask plane back to the sky must be transformed according to the actual distortion of the instrument
 * display list of targets, possibly with a graphical way to represent the priorities (size of the marker, for example)
 * move the center of the focal plane
 * change the PA
