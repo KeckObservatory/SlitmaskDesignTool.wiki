@@ -9,7 +9,7 @@ This project's purpose is to create a slitmask design tool or tools to replace t
 * PA: position angle
 
 ## Project Scope
-The project is focused on reproducing the existing capabilities of Autoslit and Dsimulator. Additional features are discussed in the appropriate section. There is no discussion of a replacement for the slitmask database and no discussion of a replacement for MAGMA, the MOSFIRE slitmask design software.
+The project is focused on reproducing the existing capabilities of Autoslit and Dsimulator. Additional features are discussed in the appropriate section. There is no discussion of a replacement for the slitmask database and no discussion of a replacement for MAGMA, the MOSFIRE slitmask design software; at the same time, the project should not close off the possibility of future MOSFIRE support with design choices made to support DEIMOS and LRIS.
 
 # Overall Description
 ## Features
