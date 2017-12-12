@@ -29,10 +29,14 @@ For each target:
 There are a number of pieces of information that are required by the slitmask database, such as author and use date. There are also observing information that are used to calculate the correct position of the slits, such as hour angle and expected wavelength range for DAR correction. It is our choice if we want to add these entries to the input file or if we want to have them as entry fields in the GUI/Web tool.
 
 ## Outputs
-* mask design information in the format required by the slitmask database (TBD)
-* mask design information in any new format that we decide to adopt as a standard format and suitable for integration in the FITS headers
-* graphic output for the observers' records: it could be a jpeg capture of the screen, a pdf/ps output, or a ds9 region file. Essentially, something that can be used as a finding chart and to verify the objects selections
+* mask design information in any new format that we decide to adopt as a standard format
 * a list of accepted/rejected objects with a record of the mask design: this is still TBD but the main purpose would be to able to reproduce the mask design at a later time
+
+The chosen output format should be readily translatable to:
+
+* a format suitable for integration in FITS headers for science data
+* mask design information in the format required by the slitmask database (TBD)
+* graphic output for the observers' records: it could be a jpeg capture of the screen, a pdf/ps output, or a ds9 region file. Essentially, something that can be used as a finding chart and to verify the objects selections
 
 # Functional Requirements
 ## Required Functionalities
