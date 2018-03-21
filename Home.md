@@ -1,6 +1,6 @@
 Welcome to the SlitmaskDesignTool wiki!
 
-## Short Draft specs Luca's email from Dec 5, 2017
+## [Short Draft specs Luca's email from Dec 5, 2017](https://github.com/KeckObservatory/SlitmaskDesignTool/wiki/Luca's-email-Dec-5-2017)
 ## [Gran Tel-SORIS-Slitmast.docs GTC MOS mask design document](https://github.com/KeckObservatory/SlitmaskDesignTool/blob/master/Documents/GranTel-OSIRIS-SlitMast.docx)
 ## [Design Notes](https://github.com/KeckObservatory/SlitmaskDesignTool/blob/master/Documents/SlitMaskDesignToolDesignDocument.docx)
 ## Questions
